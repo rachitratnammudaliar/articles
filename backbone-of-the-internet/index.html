@@ -113,6 +113,15 @@
   .li__text span{font-size:.92rem;line-height:1.4;color:var(--muted)}
   .li__cta{flex:none;background:var(--ink);color:var(--paper);padding:.55rem 1rem;font-family:var(--label);font-weight:700;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
   @media(max-width:640px){.li__body{flex-wrap:wrap}.li__text{flex-basis:calc(100% - 5.5rem)}.li__cta{width:100%;text-align:center}}
+
+  .dev{max-width:44rem;margin:1.8rem auto}
+  .dev>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:.6rem;padding:.75rem 1rem;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font-family:var(--label);font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;user-select:none}
+  .dev>summary::-webkit-details-marker{display:none}
+  .dev>summary::after{content:"+";font-size:1.2rem;line-height:1}
+  .dev[open]>summary{background:var(--ink);color:var(--paper)}
+  .dev[open]>summary::after{content:"\2212"}
+  .dev>summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+  .dev .li{margin:.8rem 0 0}
 </style>
 </head>
 <body>
@@ -383,6 +392,7 @@
   </div>
 </article>
 
+<details class="dev"><summary>About the developer</summary>
   <a class="li" href="https://www.linkedin.com/in/rachitratnammudaliar" rel="me noopener" target="_blank">
     <img class="li__banner" src="/assets/linkedin-banner.webp" width="1584" height="396" alt="" loading="lazy">
     <span class="li__body">
@@ -391,6 +401,7 @@
       <span class="li__cta">View my LinkedIn profile</span>
     </span>
   </a>
+</details>
 
 <footer>
   <a class="brand" href="/" style="text-decoration:none">Articles</a>
