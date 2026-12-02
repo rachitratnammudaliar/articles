@@ -134,6 +134,17 @@
     .trio article:last-child{border-bottom:none}
   }
   @media print{body{background:#fff}.sections{display:none}}
+
+  /* LinkedIn card */
+  .li{display:block;max-width:44rem;margin:1.8rem auto;border:2px solid var(--rule);background:var(--paper);color:var(--ink);text-decoration:none;border-bottom:2px solid var(--rule)!important}
+  .li__banner{display:block;width:100%;height:auto}
+  .li__body{display:flex;align-items:center;gap:1rem;padding:.9rem 1.1rem}
+  .li__photo{width:4.5rem;height:4.5rem;border-radius:50%;object-fit:cover;flex:none}
+  .li__text{flex:1;min-width:0;display:flex;flex-direction:column;gap:.15rem;text-transform:none;letter-spacing:0;font-family:var(--body,Georgia,serif)}
+  .li__text strong{font-size:1.15rem;font-family:var(--head,Georgia,serif)}
+  .li__text span{font-size:.92rem;line-height:1.4;color:var(--muted)}
+  .li__cta{flex:none;background:var(--ink);color:var(--paper);padding:.55rem 1rem;font-family:var(--label);font-weight:700;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+  @media(max-width:640px){.li__body{flex-wrap:wrap}.li__text{flex-basis:calc(100% - 5.5rem)}.li__cta{width:100%;text-align:center}}
 </style>
 </head>
 <body>
@@ -347,6 +358,15 @@
       </article>
     </div>
   </section>
+
+  <a class="li" href="https://www.linkedin.com/in/rachitratnammudaliar" rel="me noopener" target="_blank">
+    <img class="li__banner" src="/assets/linkedin-banner.webp" width="1584" height="396" alt="" loading="lazy">
+    <span class="li__body">
+      <img class="li__photo" src="/assets/rachit.webp" width="120" height="120" alt="" loading="lazy">
+      <span class="li__text"><strong>Rachit Ratnam Mudaliar</strong><span>Software developer, bug tester and AI model evaluator. Open to part-time, remote work and internships.</span></span>
+      <span class="li__cta">View my LinkedIn profile</span>
+    </span>
+  </a>
 
   <footer>
     <span>© <span id="yr">2026</span> Rachit Ratnam Mudaliar</span>
